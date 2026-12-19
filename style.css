@@ -338,3 +338,55 @@ body {
     object-fit: contain;
     background: #fff;
 }
+.spider-web {
+    position: absolute;
+    width: 115px;
+    height: 115px;
+    background-image: repeating-conic-gradient(from 0deg, transparent 0deg 14deg, rgba(75, 65, 55, 0.55) 14deg 15deg),
+    repeating-radial-gradient(circle at 0 0, transparent 0 10px, rgba(75, 65, 55, 0.55) 11px 12px, transparent 12px 20px);
+    background-position: top left;
+    background-size: 100% 100%;
+    opacity: 0.8;
+    pointer-events: none;
+    transform-origin: top left;
+}
+.web-top-left {
+    top: 0;
+    left: 0;
+}
+.web-top-right {
+    top: 0;
+    right: 0;
+    transform: scaleX(-1);
+}
+.web-bottom-left {
+    bottom: 0;
+    left: 0;
+    transform: scaleY(-1);
+}
+.web-bottom-right {
+    bottom: 0;
+    right: 0;
+    transform: scale(-1);
+}
+.spider-message {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #493a2c;
+    z-index: 1;
+}
+.spider-message p {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    margin: 0 0 8px;
+}
+.spider-message span {
+    font-family: Georgia, serif;
+    font-size: 14px;
+    font-style: italic;
+}
