@@ -305,10 +305,13 @@ body {
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
 }
 .vinyl img {
-    width: 48px;
-    height: 48px;
+    width: 58px;
+    height: 58px;
+    aspect-ratio: 1 / 1;
+    display: block;
     border-radius: 50%;
     object-fit: cover;
+    flex-shrink: 0;
     border: 3px solid #111;
 }
 .stage.open-song .vinyl {

@@ -2,6 +2,7 @@
 const glass = document.querySelector(".magnifying-glass");
 const candies = document.querySelectorAll(".object");
 const stage = document.querySelector(".stage");
+const songAudio = document.querySelector("#song-audio");
 
 // 2. remember where the glass is (x and y)
 let x = 0;
@@ -38,5 +39,10 @@ document.onkeydown = function (event) {
         } else {
             candy.classList.remove("big");
         }
+    }
+    if (stage.classList.contains("open-song")) {
+        songAudio.play().catch(() => {});
+    } else {
+        songAudio.pause();
     }
 };
