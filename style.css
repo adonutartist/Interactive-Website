@@ -322,3 +322,19 @@ body {
         transform: rotate(360deg);
     }
 }
+.polaroid {
+    width: 190px;
+    margin: 0 auto;
+    padding: 10px 10px 14px;
+    background: #f5f0df;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.35);
+    transform: rotate(-3deg);
+    text-align: center;
+}
+.polaroid img {
+    display: block;
+    width: 100%;
+    height: 205px;
+    object-fit: contain;
+    background: #fff;
+}
