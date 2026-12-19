@@ -287,3 +287,35 @@ body {
             81px 211px;
     }
 }
+.vinyl {
+    width: 125px;
+    height: 125px;
+    margin: 0 auto;
+    border-radius: 50%;
+    background: repeating-radial-gradient(
+        circle,
+        #111 0px,
+        #222 2px,
+        #080808 3px,
+        #111 4px
+    );
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+.vinyl img {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #111;
+}
+.stage.open-song .vinyl {
+    animation: vinyl-spin 6s linear infinite;
+}
+@keyframes vinyl-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
