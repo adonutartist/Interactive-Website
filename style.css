@@ -2,7 +2,17 @@ body {
     display: flex;
     justify-content: center;
     margin: 0;
-    background: #f58cbb;
+    background-color: #3d0200;
+    background-image: url("images/dark-wood.png");
+    background-repeat: repeat;
+    background-image:
+        radial-gradient(circle, white 2px, transparent 3px),
+        radial-gradient(circle, rgba(255,255,255,0.8) 1.5px, transparent 2.5px),
+        radial-gradient(circle, rgba(255,255,255,0.6) 1px, transparent 2px);
+
+    background-size: 90px 90px, 137px 137px, 211px 211px;
+    background-position: 0 0, 37px 0, 81px 0;
+    animation: snow 2s linear infinite;
     min-height: 100vh;
     align-items: center;
     overflow: hidden;
@@ -268,4 +278,12 @@ body {
 }
 #pull-right::after {
     bottom: 10px;
+}
+@keyframes snow {
+    to {
+        background-position:
+            0 90px,
+            37px 137px,
+            81px 211px;
+    }
 }
