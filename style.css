@@ -177,6 +177,7 @@ body {
     position: absolute;
     border-radius: 6px;
     box-shadow: 0 3px 6px rgba(0, 0, 0, 0.5);
+    z-index: 2;
 }
 .pull::before,
 .pull::after {
@@ -204,4 +205,67 @@ body {
 }
 #pull-top::after {
     right: 10px;
+}
+#pull-bottom {
+    bottom: -30px;
+    left: 50%;
+    width: 70px;
+    height: 12px;
+    margin-left: -35px;
+    background: linear-gradient(to top, #f6e3a1, #c9a13b 55%, #8a6a1c);
+}
+#pull-bottom::before,
+#pull-bottom::after {
+    bottom: 100%;
+    width: 5px;
+    height: 16px;
+    background: linear-gradient(90deg, #8a6a1c, #c9a13b, #8a6a1c);
+}
+#pull-bottom::before {
+    left: 10px;
+}
+#pull-bottom::after {
+    right: 10px;
+}
+#pull-left {
+    top: 50%;
+    left: -30px;
+    width: 12px;
+    height: 70px;
+    margin-top: -35px;
+    background: linear-gradient(90deg, #f6e3a1, #c9a13b 55%, #8a6a1c);
+}
+#pull-left::before,
+#pull-left::after {
+    left: 100%;
+    width: 16px;
+    height: 5px;
+    background: linear-gradient(#8a6a1c, #c9a13b, #8a6a1c);
+}
+#pull-left::before {
+    top: 10px;
+}
+#pull-left::after {
+    bottom: 10px;
+}
+#pull-right {
+    top: 50%;
+    right: -30px;
+    width: 12px;
+    height: 70px;
+    margin-top: -35px;
+    background: linear-gradient(90deg, #8a6a1c, #c9a13b 55%, #f6e3a1);
+}
+#pull-right::before,
+#pull-right::after {
+    right: 100%;
+    width: 16px;
+    height: 5px;
+    background: linear-gradient(#8a6a1c, #c9a13b, #8a6a1c);
+}
+#pull-right::before {
+    top: 10px;
+}
+#pull-right::after {
+    bottom: 10px;
 }
