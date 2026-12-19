@@ -27,8 +27,6 @@ document.onkeydown = function (event) {
     glass.style.left = x - 10 + "px";
     glass.style.top = y - 10 + "px";
 
-    stage.className = "stage";
-
     for (const candy of candies) {
         if (x === candy.offsetLeft && y === candy.offsetTop) {
             candy.classList.add("big");
